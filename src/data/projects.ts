@@ -53,18 +53,18 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "spam-detector",
-    title: "Spam Detector",
-    description: "A spam detector that uses Multinomial Naive Bayes and a K-Nearest Neighbors algorithm, both implemented from scratch.\n\nI focused on the data preprocessing and augmentation, and connecting the algorithms to a website for a smoother UX.",
-    coverImage: "/spam-detector-cover.png",
-    liveUrl: "https://github.com/jesslaurena/spam-detector",
-    liveName: "GitHub: Spam Detector",
-    role: "Developer",
-    date: "November 2025",
-    techStack: "Python, NumPy, Streamlit, GitHub",
+    slug: "mindscape",
+    title: "Mindscape",
+    description: "A story-driven 2D platformer game that follows a girl through a world her mind has created. In the real world, she is experiencing a panic attack, and in this escape she has created she must fight her fears, harness positivity, and stay grounded in order to take back control.",
+    coverImage: "/mindscape-cover.png",
+    liveUrl: "https://jesslaurena.itch.io/mindscape",
+    liveName: "Play Mindscape",
+    role: "Game Designer & Developer",
+    date: "August 2025 - December 2025",
+    techStack: "Unity, C#",
     blocks: [
       {
-        video: "/spam-detector-video.mp4",
+        images: ["/mindscape-img1.png", "/mindscape-img2.png"],
         body: ""
       },
     ],
@@ -87,9 +87,26 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "hayley-power",
+    title: "Hayley Power Portfolio",
+    description: "A portfolio website for Hayley Power, a UF media production student going into artist management. I worked closely with Hayley to design a site that fit her aesthetic and needs, while also ensuring a smooth user experience and responsive design.\n\nThe site has received positive feedback from her recruiters and has helped Hayley establish a professional online presence.",
+    coverImage: "/hayley-power-cover.png",
+    liveUrl: "https://www.hayleyrpower.com/",
+    liveName: "Hayley Power Portfolio",
+    role: "Web Designer & Developer",
+    date: "May 2025",
+    techStack: "React, Tailwind, Next.js, Vercel",
+    blocks: [
+      {
+        images: ["/hayley-power-img1.png", "/hayley-power-img2.png"],
+        body: ""
+      },
+    ],
+  },
+  {
     slug: "minesweeper",
     title: "Minesweeper",
-    description: " Implemented object-oriented game logic in C++ for randomized mine placement, flood-fill uncovering, flagging, and win/loss detection.\n\nDesigned and rendered interactive UI using SFML, including tile states, grid layout, flag counter, and countdown timer.",
+    description: "Implemented object-oriented game logic in C++ for randomized mine placement, flood-fill uncovering, flagging, and win/loss detection.\n\nDesigned and rendered interactive UI using SFML, including tile states, grid layout, flag counter, and countdown timer.",
     coverImage: "/minesweeper-cvr.png",
     liveUrl: "https://github.com/jesslaurena/minesweeper",
     liveName: "GitHub: Minesweeper",
@@ -102,7 +119,24 @@ export const projects: Project[] = [
         body: ""
       },
     ],
-  }
+  },
+    {
+    slug: "spam-detector",
+    title: "Spam Detector",
+    description: "A spam detector that uses Multinomial Naive Bayes and a K-Nearest Neighbors algorithm, both implemented from scratch.\n\nI focused on the data preprocessing and augmentation, and connecting the algorithms to a website for a smoother UX.",
+    coverImage: "/spam-detector-cover.png",
+    liveUrl: "https://github.com/jesslaurena/spam-detector",
+    liveName: "GitHub: Spam Detector",
+    role: "Developer",
+    date: "November 2025",
+    techStack: "Python, NumPy, Streamlit, GitHub",
+    blocks: [
+      {
+        video: "/spam-detector-video.mp4",
+        body: ""
+      },
+    ],
+  },
 ];
 
 // Helper function to get a project by slug
