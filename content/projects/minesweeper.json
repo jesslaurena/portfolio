@@ -1,0 +1,11 @@
+{
+  "title": "Minesweeper",
+  "description": "Implemented object-oriented game logic in C++ for randomized mine placement, flood-fill uncovering, flagging, and win/loss detection.\n\nDesigned and rendered interactive UI using SFML, including tile states, grid layout, flag counter, and countdown timer.",
+  "coverImage": "/minesweeper-cvr.png",
+  "liveUrl": "https://github.com/jesslaurena/minesweeper",
+  "liveName": "GitHub: Minesweeper",
+  "role": "Developer",
+  "date": "April 2025",
+  "techStack": "C++, SFML",
+  "order": 140
+}

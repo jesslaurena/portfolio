@@ -1,0 +1,72 @@
+media:
+  input: public
+  output: /
+  categories: [image, video]
+
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    format: json
+    filename:
+      template: "{primary}.json"
+      field: create
+    view:
+      fields: [title, order]
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        label: Project title
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+      - name: coverImage
+        label: Cover image
+        type: image
+        required: true
+      - name: order
+        label: Display order
+        description: Lower numbers appear first. Leave blank to list this project after numbered entries.
+        type: number
+      - name: role
+        label: Role
+        type: string
+      - name: date
+        label: Date or date range
+        type: string
+      - name: techStack
+        label: Tech stack
+        type: string
+      - name: liveUrl
+        label: Project link URL
+        type: string
+      - name: liveName
+        label: Project link label
+        type: string
+      - name: blocks
+        label: Case study sections
+        type: object
+        list: true
+        fields:
+          - name: body
+            label: Section text
+            type: text
+          - name: image
+            label: Single image
+            type: image
+          - name: images
+            label: Screenshot gallery
+            type: image
+            options:
+              multiple: { max: 3 }
+          - name: video
+            label: Video (MP4)
+            type: file
+            options:
+              extensions: [mp4]

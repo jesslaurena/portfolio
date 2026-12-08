@@ -1,0 +1,14 @@
+{
+  "title": "Bug Buzz",
+  "coverImage": "/bug-buzz-cover.png",
+  "order": 80,
+  "blocks": [
+    {
+      "images": [
+        "/bug-buzz-img1.png",
+        "/bug-buzz-img2.png",
+        "/bug-buzz-img3.png"
+      ]
+    }
+  ]
+}

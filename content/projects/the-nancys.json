@@ -1,0 +1,11 @@
+{
+  "title": "The Nancys",
+  "description": "The Nancys are a Gainesville-based indie rock band. When I joined their team, they weren't sure how to go about creating a website. I took on the project myself, and over the course of a few weeks I designed, developed, and published the site!\n\nI now manage the site, creating featured sections for new music and keeping the ticket page up to date. The site has drawn over 3,000 visitors and contributed to a 65% increase in ticket sales.",
+  "coverImage": "/the-nancys-cover.png",
+  "liveUrl": "https://thenancysband.com/",
+  "liveName": "The Nancys Band - Official Website",
+  "role": "Web Developer",
+  "date": "January 2025 - Present",
+  "techStack": "HTML5, CSS, Firebase",
+  "order": 30
+}

@@ -1,5 +1,5 @@
 export interface ProjectBlock {
-  body: string;
+  body?: string;
   image?: string; // Optional single image path
   images?: string[]; // Optional array of images (for 3 images side by side)
   video?: string; // Optional video path (mp4)

@@ -8,6 +8,8 @@ interface ProjectPageProps {
   params: Promise<{ slug: string }>;
 }
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const slugs = getAllProjectSlugs();
   return slugs.map((slug) => ({
@@ -106,18 +108,17 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         <div className="space-y-16">
           {project.blocks.map((block, index) => {
             const blockNumber = index + 1;
-            const hasImage = !!block.image;
+            const images = block.images?.filter(Boolean) ?? [];
+            const image = block.image || images[0];
             const hasVideo = !!block.video;
-            const hasTwoImages = !!block.images && block.images.length === 2;
-            const hasThreeImages = !!block.images && block.images.length === 3;
             const isEven = blockNumber % 2 === 0;
 
             // Block with 2 images side by side (horizontal screenshots)
-            if (hasTwoImages) {
+            if (images.length === 2) {
               return (
                 <div key={index} className="w-full">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 rounded-2xl">
-                    {block.images!.map((img, imgIndex) => (
+                    {images.map((img, imgIndex) => (
                       <div
                         key={imgIndex}
                         className="relative w-full aspect-video overflow-hidden"
@@ -137,11 +138,11 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             }
 
             // Block with 3 images side by side (vertical phone screenshots)
-            if (hasThreeImages) {
+            if (images.length === 3) {
               return (
                 <div key={index} className="w-full">
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 bg-(--primary-light) py-8 px-8 rounded-2xl">
-                    {block.images!.map((img, imgIndex) => (
+                    {images.map((img, imgIndex) => (
                       <div
                         key={imgIndex}
                         className="relative w-full min-h-[600px] md:min-h-[800px] rounded-2xl overflow-hidden"
@@ -187,7 +188,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               );
             }
 
-            if (!hasImage) {
+            if (!image) {
+              if (!block.body?.trim()) return null;
               // Full width text block
               return (
                 <div key={index} className="w-full">
@@ -199,12 +201,12 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             }
 
             // Single image with no body text - full width
-            if (hasImage && (!block.body || block.body.trim() === '')) {
+            if (!block.body?.trim()) {
               return (
                 <div key={index} className="w-full">
                   <div className="relative w-full aspect-video overflow-hidden">
                     <Image
-                      src={block.image!}
+                      src={image}
                       alt={`${project.title} - Block ${blockNumber}`}
                       fill
                       sizes="(max-width: 768px) 100vw, 100vw"
@@ -232,7 +234,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 {/* Image */}
                 <div className="flex-1 relative w-full h-64 md:h-96 rounded-2xl overflow-hidden shadow-lg">
                   <Image
-                    src={block.image!}
+                    src={image}
                     alt={`${project.title} - Block ${blockNumber}`}
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"

@@ -1,0 +1,19 @@
+{
+  "title": "FilmPop",
+  "coverImage": "/filmpop-cover.png",
+  "liveUrl": "https://github.com/isa-par06/FilmPop",
+  "liveName": "GitHub: FilmPop",
+  "role": "Frontend Software Engineer",
+  "date": "January 2026 - April 2026",
+  "techStack": "React Native, Expo Go, Firebase",
+  "order": 40,
+  "blocks": [
+    {
+      "images": [
+        "/filmpop-img1.png",
+        "/filmpop-img2.jpeg",
+        "/filmpop-img3.png"
+      ]
+    }
+  ]
+}

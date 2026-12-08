@@ -1,0 +1,16 @@
+{
+  "title": "Spam Detector",
+  "description": "A spam detector that uses Multinomial Naive Bayes and a K-Nearest Neighbors algorithm, both implemented from scratch.\n\nI focused on the data preprocessing and augmentation, and connecting the algorithms to a website for a smoother UX.",
+  "coverImage": "/spam-detector-cover.png",
+  "liveUrl": "https://github.com/jesslaurena/spam-detector",
+  "liveName": "GitHub: Spam Detector",
+  "role": "Developer",
+  "date": "November 2025",
+  "techStack": "Python, NumPy, Streamlit, GitHub",
+  "order": 150,
+  "blocks": [
+    {
+      "video": "/spam-detector-video.mp4"
+    }
+  ]
+}
