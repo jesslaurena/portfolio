@@ -1,10 +1,11 @@
-"use client"
 import Link from "next/link";
 import Image from "next/image";
-import { projects } from "@/data/projects";
+import { getProjects } from "@/data/projects";
 import { primaryDark } from "@/constants/colors";
 
 export default function Projects() {
+  const projects = getProjects();
+
   return (
     <div className="min-h-screen">
       <div className="max-w-7xl mx-auto py-16 px-6">

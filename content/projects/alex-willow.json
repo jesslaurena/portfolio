@@ -1,0 +1,10 @@
+{
+  "title": "Alex Willow",
+  "coverImage": "/alex-willow-cover.png",
+  "liveUrl": "https://alexwillowmusic.com/",
+  "liveName": "Alex Willow - Official Website",
+  "role": "Development Manager",
+  "date": "January 2026 - Present",
+  "techStack": "React, Next.js, Tailwind, Firebase",
+  "order": 60
+}

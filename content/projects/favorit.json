@@ -1,0 +1,20 @@
+{
+  "title": "FavorIt",
+  "description": "Mobile app hosting a a student-powered system where people help each other in real time, set their own rates, and earn money doing things they were already going to do. I focused on an optimized user experience and fast development, bringing the company from idea to execution in 3 months.\n\nWorked closely with the CEO and CTO to lead a team of 5 other developers in a fast-paced environment. We successfully launched a product that is used by 1,000+ students at UF and captured campus attention by drawing over 3M views on social media platforms.",
+  "coverImage": "/favorit-cover.png",
+  "liveUrl": "https://favoritapp.com",
+  "liveName": "FavorIt",
+  "role": "Co-Founder & CPO",
+  "date": "April 2025 - December 2025",
+  "techStack": "React Native, Firebase, Stripe, Expo, Google Maps API, React, Next.js, GitHub",
+  "order": 10,
+  "blocks": [
+    {
+      "images": [
+        "/favorit-img1.jpeg",
+        "/favorit-img2.jpeg",
+        "/favorit-img3.jpeg"
+      ]
+    }
+  ]
+}

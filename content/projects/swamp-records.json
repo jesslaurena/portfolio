@@ -1,0 +1,19 @@
+{
+  "title": "Swamp Records",
+  "description": "Swamp records is a student-run artist resource agency at the University of Florida. When I joined the organization, there was an outdated Wix site and no clear direction in terms of technical development. I quickly stepped up, independently developing the organization's official website from scratch.\n\nI am now forming a Development team with 4-6 members to assist with the day-to-day upkeep of the websites I've created, as well as to help design and develop websites for new signed musicians. I am looking forward to mentoring new members and working on more internal projects this semester.",
+  "coverImage": "/swamp-cover.png",
+  "liveUrl": "https://www.swamprecords.org/",
+  "liveName": "Swamp Records",
+  "role": "Development Director",
+  "date": "August 2024 - Present",
+  "techStack": "React, Next.js, Vercel, HTML5, CSS, Tailwind, Firebase",
+  "order": 20,
+  "blocks": [
+    {
+      "images": [
+        "/swamp-img1.png",
+        "/swamp-img2.png"
+      ]
+    }
+  ]
+}

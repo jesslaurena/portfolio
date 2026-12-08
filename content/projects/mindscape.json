@@ -1,0 +1,19 @@
+{
+  "title": "Mindscape",
+  "description": "A story-driven 2D platformer game that follows a girl through a world her mind has created. In the real world, she is experiencing a panic attack, and in this escape she has created she must fight her fears, harness positivity, and stay grounded in order to take back control.",
+  "coverImage": "/mindscape-cover.png",
+  "liveUrl": "https://jesslaurena.itch.io/mindscape",
+  "liveName": "Play Mindscape",
+  "role": "Game Designer & Developer",
+  "date": "August 2025 - December 2025",
+  "techStack": "Unity, C#",
+  "order": 110,
+  "blocks": [
+    {
+      "images": [
+        "/mindscape-img1.png",
+        "/mindscape-img2.png"
+      ]
+    }
+  ]
+}

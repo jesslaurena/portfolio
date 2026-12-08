@@ -1,0 +1,16 @@
+{
+  "title": "Chomplate",
+  "description": "A mobile app created at UF WiNGHacks, awarded First Flight Award for being judged the best project out of 10 groups of fellow first-time hackers.\n\nDeciding what to eat can be a challenge in our busy day-to-day lives. With Chomplate, meal planning is easier than ever! We're focused on lowering stress levels and promoting healthy eating habits.",
+  "coverImage": "/chomplate-cover.png",
+  "liveUrl": "https://devpost.com/software/chomplate?_gl=1*n9sny4*_gcl_au*MTk0MjUxMjQzNi4xNzY3NDg4NTg3*_ga*NTYxNTkyNzU2LjE3Njc0ODg1ODc.*_ga_0YHJK3Y10M*czE3Njc0ODg1ODckbzEkZzEkdDE3Njc0ODk2MTYkajYwJGwwJGgw",
+  "liveName": "Devpost: Chomplate",
+  "role": "Developer",
+  "date": "February 2025",
+  "techStack": "React Native, Expo Go, Appwrite, GitHub",
+  "order": 120,
+  "blocks": [
+    {
+      "image": "/chomplate-img1.png"
+    }
+  ]
+}

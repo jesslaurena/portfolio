@@ -1,0 +1,19 @@
+{
+  "title": "Hayley Power Portfolio",
+  "description": "A portfolio website for Hayley Power, a UF media production student going into artist management. I worked closely with Hayley to design a site that fit her aesthetic and needs, while also ensuring a smooth user experience and responsive design.\n\nThe site has received positive feedback from her recruiters and has helped Hayley establish a professional online presence.",
+  "coverImage": "/hayley-power-cover.png",
+  "liveUrl": "https://www.hayleyrpower.com/",
+  "liveName": "Hayley Power Portfolio",
+  "role": "Web Designer & Developer",
+  "date": "May 2025",
+  "techStack": "React, Tailwind, Next.js, Vercel",
+  "order": 130,
+  "blocks": [
+    {
+      "images": [
+        "/hayley-power-img1.png",
+        "/hayley-power-img2.png"
+      ]
+    }
+  ]
+}
